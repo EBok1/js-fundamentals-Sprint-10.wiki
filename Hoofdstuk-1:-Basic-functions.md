@@ -1,11 +1,11 @@
-This piece of code defines a function called sum
+Deze code legt uit wat sum doet binnen een functie.  
 ```
 function sum(x, y) {
     return x + y;
 }
 ```
 
-In JavaScript, you have to return from inside functions. If you forget to write return, your function will return undefined
+In javascript moet je een return functie gebruiken, als je dit niet gebruikt zal de functie terugkomen als undefined. 
 ```
 function sum(x, y) {
     return x + y;
